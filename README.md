@@ -48,7 +48,7 @@ An AI flight price platform that collects its own data and trains its own model,
 for about **$1 a day**. Figures regenerate nightly from the live database:
 
 <!-- stats:start:strip · generated from the live database, do not hand-edit -->
-**47.1M+** prices · **5.33M+** flights · **72** active routes · **13.6 GB** on disk ·
+**47.4M+** prices · **5.37M+** flights · **72** active routes · **13.8 GB** on disk ·
 collecting since 2026-02-02.
 <!-- stats:end:strip -->
 
